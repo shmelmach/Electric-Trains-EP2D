@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>latest</LangVersion><Version>1.9.0</Version>
+    <ElectricTrainsDir Condition="'$(ElectricTrainsDir)' == ''">$(MSBuildProjectDirectory)\..</ElectricTrainsDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx;0Harmony" HintPath="$(ElectricTrainsDir)\BepInEx\core\%(Identity).dll" Private="false" />
+    <Reference Include="Assembly-CSharp;UnityEngine;UnityEngine.CoreModule;UnityEngine.PhysicsModule;UnityEngine.ImageConversionModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.TextRenderingModule" HintPath="$(ElectricTrainsDir)\Electric Trains_Data\Managed\%(Identity).dll" Private="false" />
+  </ItemGroup>
+</Project>
